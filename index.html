@@ -677,7 +677,22 @@
         }
 
         /* Mobile Responsiveness */
+        @media (max-width: 1024px) {
+            .courses-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .hero-container {
+                gap: 60px;
+            }
+        }
+
         @media (max-width: 768px) {
+            .container {
+                padding: 0 20px;
+            }
+            
             .nav-menu {
                 display: none;
             }
@@ -694,37 +709,170 @@
 
             .hero-title {
                 font-size: 2.5rem;
+                line-height: 1.2;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+                margin-bottom: 30px;
             }
 
             .hero-features {
                 grid-template-columns: 1fr;
+                gap: 10px;
+                margin-bottom: 30px;
             }
 
             .hero-stats {
                 justify-content: center;
+                gap: 20px;
+                margin-bottom: 30px;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+                padding: 16px 32px;
+                font-size: 1rem;
             }
 
             .courses-grid {
                 grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .course-card {
+                padding: 30px 25px;
+            }
+
+            .course-icon {
+                width: 70px;
+                height: 70px;
+                font-size: 1.8rem;
+            }
+
+            .course-title {
+                font-size: 1.3rem;
+            }
+
+            .course-footer {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .course-price {
+                font-size: 1.5rem;
+            }
+
+            .course-btn {
+                width: 100%;
+                padding: 15px;
+                text-align: center;
+            }
+
+            .trust-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .trust-card {
+                padding: 30px 25px;
             }
 
             .enrollment-form {
-                padding: 40px 30px;
+                padding: 40px 25px;
+                margin: 0 20px;
             }
 
             .visual-container {
-                width: 300px;
-                height: 300px;
+                width: 280px;
+                height: 280px;
             }
 
             .cube-face {
-                width: 200px;
-                height: 200px;
-                font-size: 2.5rem;
+                width: 180px;
+                height: 180px;
+                font-size: 2rem;
             }
 
             .section-title h2 {
-                font-size: 2.5rem;
+                font-size: 2.2rem;
+                line-height: 1.2;
+            }
+
+            .section-title p {
+                font-size: 1rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 100px 0 40px;
+            }
+
+            .trust-section, .courses-section, .enrollment-section {
+                padding: 80px 0;
+            }
+
+            .section-title {
+                margin-bottom: 50px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+
+            .course-card {
+                padding: 25px 20px;
+            }
+
+            .enrollment-form {
+                padding: 30px 20px;
+            }
+
+            .visual-container {
+                width: 240px;
+                height: 240px;
+            }
+
+            .cube-face {
+                width: 150px;
+                height: 150px;
+                font-size: 1.5rem;
+            }
+
+            .stat-number {
+                font-size: 1.8rem;
+            }
+
+            .stat-label {
+                font-size: 0.8rem;
             }
         }
     </style>
@@ -860,209 +1008,65 @@
     </section>
 
     <!-- Courses Section -->
-    <section id="courses" class="courses-section">
-        <div class="container">
-            <div class="section-title">
-                <div class="section-badge">Our Premium Programs</div>
-                <h2>Industry-Leading Training Programs</h2>
-                <p>Choose from our comprehensive range of pharma and healthcare courses designed by industry experts to prepare you for global career opportunities in the fastest-growing healthcare sectors.</p>
-            </div>
+    <!-- Courses Section -->
+<section id="courses" class="courses-section">
+  <div class="container">
+    <div class="section-title">
+      <div class="section-badge">Our Premium Programs</div>
+      <h2>Industry-Leading Training Programs</h2>
+      <p>Choose from our two specialized certificate programs designed by industry experts to prepare you for global career opportunities in pharma and healthcare.</p>
+    </div>
 
-            <div class="courses-grid">
-                <!-- Clinical Research Course -->
-                <div class="course-card">
-                    <div class="course-icon">🔬</div>
-                    <h3 class="course-title">Clinical Research</h3>
-                    <div class="course-duration">3 Months Program</div>
-                    <p class="course-description">
-                        Master clinical trials, GCP guidelines, and research methodologies. Become a certified Clinical Research Associate with hands-on training and real-world case studies.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>GCP & ICH-GCP Guidelines</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Protocol Development & Review</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Site Management & Monitoring</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>CRA Certification Preparation</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹30,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-
-                <!-- Pharmacovigilance Course -->
-                <div class="course-card">
-                    <div class="course-icon">💊</div>
-                    <h3 class="course-title">Pharmacovigilance</h3>
-                    <div class="course-duration">3 Months Program</div>
-                    <p class="course-description">
-                        Ensure drug safety with expert training in adverse event reporting, signal detection, and risk management practices for global pharmaceutical markets.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Adverse Event Reporting & ICSR</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Signal Detection & Management</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Risk Management Plans (RMP)</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Global PV Regulations & Guidelines</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹30,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-
-                <!-- Medical Coding Course -->
-                <div class="course-card">
-                    <div class="course-icon">🏥</div>
-                    <h3 class="course-title">Medical Coding</h3>
-                    <div class="course-duration">2 Months Program</div>
-                    <p class="course-description">
-                        Master ICD-10, CPT, and HCPCS coding systems. Learn medical terminology, anatomy, and healthcare billing processes with CPC certification preparation.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>ICD-10-CM & PCS Coding</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>CPT & HCPCS Coding Systems</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Medical Terminology & Anatomy</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>CPC Certification Preparation</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹30,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-
-                <!-- Clinical Data Management Course -->
-                <div class="course-card">
-                    <div class="course-icon">📊</div>
-                    <h3 class="course-title">Clinical Data Management</h3>
-                    <div class="course-duration">3 Months Program</div>
-                    <p class="course-description">
-                        Learn comprehensive data management for clinical trials including database design, data validation, and statistical analysis with industry-standard tools.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Database Design & Development</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Data Validation & Quality Control</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Statistical Analysis & Reporting</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>EDC Systems Training</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹35,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-
-                <!-- Regulatory Affairs Course -->
-                <div class="course-card">
-                    <div class="course-icon">📋</div>
-                    <h3 class="course-title">Regulatory Affairs</h3>
-                    <div class="course-duration">3 Months Program</div>
-                    <p class="course-description">
-                        Navigate complex pharmaceutical regulations with expert training in drug approval processes, compliance, and global regulatory strategies.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>FDA & EMA Submission Processes</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Drug Development Lifecycle</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Regulatory Compliance & Strategy</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Global Market Access</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹35,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-
-                <!-- Biostatistics Course -->
-                <div class="course-card">
-                    <div class="course-icon">📈</div>
-                    <h3 class="course-title">Biostatistics</h3>
-                    <div class="course-duration">4 Months Program</div>
-                    <p class="course-description">
-                        Master statistical methods for clinical research including study design, data analysis, and interpretation using SAS, R, and other statistical software.
-                    </p>
-                    <ul class="course-features">
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Statistical Study Design</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>SAS & R Programming</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Clinical Trial Statistics</span>
-                        </li>
-                        <li>
-                            <div class="feature-check">✓</div>
-                            <span>Regulatory Statistics</span>
-                        </li>
-                    </ul>
-                    <div class="course-footer">
-                        <div class="course-price">₹40,000</div>
-                        <a href="#enroll" class="course-btn">Enroll Now</a>
-                    </div>
-                </div>
-            </div>
+    <div class="courses-grid">
+      <!-- Clinical Research Course -->
+      <div class="course-card">
+        <div class="course-icon">🔬</div>
+        <h3 class="course-title">Clinical Research</h3>
+        <div class="course-subtitle" style="color:#0073e6; font-weight:bold; margin-bottom:8px;">
+          Certificate Course in Clinical Research
         </div>
-    </section>
+        <div class="course-duration">4 Months Program</div>
+        <p class="course-description">
+          A comprehensive program covering Clinical Research, Pharmacovigilance, Clinical Data Management, and Regulatory Affairs to prepare you for global pharma careers.
+        </p>
+        <ul class="course-features">
+          <li><div class="feature-check">✓</div><span>Clinical Research (CR)</span></li>
+          <li><div class="feature-check">✓</div><span>Pharmacovigilance (PV)</span></li>
+          <li><div class="feature-check">✓</div><span>Clinical Data Management (CDM)</span></li>
+          <li><div class="feature-check">✓</div><span>Regulatory Affairs (RA)</span></li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">₹30,000</div>
+          <a href="#enroll" class="course-btn">Enroll Now</a>
+        </div>
+      </div>
+
+      <!-- Medical Coding Course -->
+      <div class="course-card">
+        <div class="course-icon">🏥</div>
+        <h3 class="course-title">Medical Coding</h3>
+        <div class="course-subtitle" style="color:#0073e6; font-weight:bold; margin-bottom:8px;">
+          Certificate Course in Medical Coding
+        </div>
+        <div class="course-duration">4 Months Program</div>
+        <p class="course-description">
+          Master ICD-10, CPT, and HCPCS coding systems with hands-on training, medical terminology, and CPC certification preparation.
+        </p>
+        <ul class="course-features">
+          <li><div class="feature-check">✓</div><span>ICD-10, CPT & HCPCS Training</span></li>
+          <li><div class="feature-check">✓</div><span>Medical Terminology & Anatomy</span></li>
+          <li><div class="feature-check">✓</div><span>Healthcare Billing Processes</span></li>
+          <li><div class="feature-check">✓</div><span>CPC Certification Preparation</span></li>
+        </ul>
+        <div class="course-footer">
+          <div class="course-price">₹30,000</div>
+          <a href="#enroll" class="course-btn">Enroll Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
     <!-- Enrollment Section -->
     <section id="enroll" class="enrollment-section">
@@ -1093,12 +1097,8 @@
                         <label class="form-label">Course of Interest *</label>
                         <select class="form-select" required>
                             <option value="">Select a course</option>
-                            <option value="clinical-research">Clinical Research</option>
-                            <option value="pharmacovigilance">Pharmacovigilance</option>
+                            <option value="clinical-research">Clinical Research (CR, PV, CDM, RA)</option>
                             <option value="medical-coding">Medical Coding</option>
-                            <option value="clinical-data-management">Clinical Data Management</option>
-                            <option value="regulatory-affairs">Regulatory Affairs</option>
-                            <option value="biostatistics">Biostatistics</option>
                         </select>
                     </div>
                     
@@ -1128,7 +1128,7 @@
                     <h3>🎓 Kuben Academy</h3>
                     <p>India's leading pharmaceutical and healthcare training institute, dedicated to transforming careers through expert education and industry-aligned programs.</p>
                     <div style="display: flex; gap: 15px; margin-top: 20px;">
-                        <a href="mailto:info@kubenacademy.com" style="color: #667eea; font-size: 24px;">📧</a>
+                        <a href="mailto:info@kuben.in" style="color: #667eea; font-size: 24px;">📧</a>
                         <a href="tel:+919209150839" style="color: #667eea; font-size: 24px;">📱</a>
                         <a href="#" style="color: #667eea; font-size: 24px;">🐦</a>
                         <a href="#" style="color: #667eea; font-size: 24px;">💼</a>
@@ -1149,13 +1149,13 @@
                 
                 <!-- Courses -->
                 <div class="footer-section">
-                    <h3>Popular Courses</h3>
+                    <h3>Our Courses</h3>
                     <ul>
-                        <li><a href="#courses">Clinical Research</a></li>
-                        <li><a href="#courses">Pharmacovigilance</a></li>
+                        <li><a href="#courses">Clinical Research (CR, PV, CDM, RA)</a></li>
                         <li><a href="#courses">Medical Coding</a></li>
-                        <li><a href="#courses">Clinical Data Management</a></li>
-                        <li><a href="#courses">Regulatory Affairs</a></li>
+                        <li><a href="#courses">Certificate Programs</a></li>
+                        <li><a href="#courses">Industry Training</a></li>
+                        <li><a href="#courses">Career Development</a></li>
                     </ul>
                 </div>
                 
@@ -1167,7 +1167,7 @@
                             📞 +91 92091 50839
                         </p>
                         <p style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
-                            📧 info@kubenacademy.com
+                            📧 info@kuben.in
                         </p>
                         <p style="margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
                             🕒 Mon - Sat: 9:00 AM - 7:00 PM
